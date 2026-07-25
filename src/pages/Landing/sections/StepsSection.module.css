@@ -1,0 +1,76 @@
+.section {
+  padding: 80px 0px;
+  background-color: #020202; 
+  text-align: center;
+  color: #fff;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.pill {
+  display: inline-block;
+  padding: 8px 40px;
+  background: 
+    linear-gradient(#080808, #080808) padding-box, 
+    linear-gradient(to right, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0) 100%) border-box;
+  border: 0.84px solid transparent; 
+  border-radius: 100px;
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 32px;
+  transition: opacity 0.2s ease;
+  cursor: default;
+}
+
+.pill:hover {
+  opacity: 0.8;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  margin-bottom: 60px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 48px; 
+}
+
+.partner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  opacity: 0.6; 
+  transition: opacity 0.3s ease;
+}
+
+.partner:hover {
+  opacity: 1; 
+}
+
+.logoImg {
+  width: 32px; 
+  height: auto;
+  filter: brightness(0) invert(1); 
+}
+
+.partnerName {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+@media (max-width: 768px) {
+  .title { font-size: 32px; }
+  .row { gap: 24px; }
+}

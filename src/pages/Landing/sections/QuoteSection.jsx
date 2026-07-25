@@ -1,0 +1,69 @@
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import s from './QuoteSection.module.css';
+
+const PlaceholderIcon = () => (
+  <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g opacity="0.2">
+      <path d="M42.1875 7.8125H7.8125C6.9837 7.8125 6.18884 8.14174 5.60279 8.72779C5.01674 9.31384 4.6875 10.1087 4.6875 10.9375V39.0625C4.6875 39.8913 5.01674 40.6862 5.60279 41.2722C6.18884 41.8583 6.9837 42.1875 7.8125 42.1875H42.1875C43.0163 42.1875 43.8112 41.8583 44.3972 41.2722C44.9833 40.6862 45.3125 39.0625 45.3125 39.0625V10.9375C45.3125 10.1087 44.9833 9.31384 44.3972 8.72779C43.8112 8.14174 43.0163 7.8125 42.1875 7.8125ZM42.1875 10.9375V31.0059L37.0957 25.916C36.8055 25.6258 36.461 25.3955 36.0818 25.2384C35.7026 25.0813 35.2962 25.0005 34.8857 25.0005C34.4753 25.0005 34.0689 25.0813 33.6897 25.2384C33.3105 25.3955 32.966 25.6258 32.6758 25.916L28.7695 29.8223L20.1758 21.2285C19.5898 20.6429 18.7952 20.3139 17.9668 20.3139C17.1383 20.3139 16.3438 20.6429 15.7578 21.2285L7.8125 29.1738V10.9375H42.1875ZM7.8125 33.5938L17.9688 23.4375L33.5938 39.0625H7.8125V33.5938ZM42.1875 39.0625H38.0137L30.9824 32.0312L34.8887 28.125L42.1875 35.4258V39.0625ZM28.125 19.5312C28.125 19.0677 28.2625 18.6146 28.52 18.2291C28.7775 17.8437 29.1436 17.5433 29.5718 17.3659C30.0001 17.1885 30.4713 17.1421 30.926 17.2325C31.3806 17.323 31.7983 17.5462 32.126 17.874C32.4538 18.2017 32.677 18.6194 32.7675 19.074C32.8579 19.5286 32.8115 19.9999 32.6341 20.4282C32.4567 20.8564 32.1563 21.2225 31.7709 21.48C31.3854 21.7375 30.9323 21.875 30.4688 21.875C29.8471 21.875 29.251 21.6281 28.8115 21.1885C28.3719 20.749 28.125 20.1529 28.125 19.5312Z" fill="#110E0D" />
+    </g>
+  </svg>
+);
+
+const testimonials = [
+  { 
+    name: 'Jozir Lonli', 
+    role: 'Software Engineer', 
+    text: 'We’ve tried numerous AI platforms, but none matched the efficiency and intuitive design of this solution.' 
+  },
+  { 
+    name: 'Clara Bennett', 
+    role: 'Software Engineer', 
+    text: 'I’ve tested many automation tools before, yet none delivered the speed and accuracy this platform consistently provides.' 
+  },
+  { 
+    name: 'Josherin', 
+    role: 'Marketing', 
+    text: 'We’ve partnered with multiple tech providers, but none offered the reliability and insights we now enjoy every day.' 
+  },
+];
+
+export default function QuoteSection() {
+  const cardPositions = [s.cardLeft, s.cardCenter, s.cardRight];
+
+  return (
+    <section className={s.section}>
+      <div className={s.inner}>
+        <div className={s.badge}>Testimonials</div>
+
+        <h2 className={s.heading}>
+          <span className={s.grey}>With advanced</span> <span className={s.white}>AI conversations</span>, <span className={s.grey}>you can access</span>
+          <span className={s.white}> knowledge instantly, automate tasks</span>, <span className={s.grey}>and stay connected to smarter insights anytime,</span> <span className={s.white}>anywhere.</span>
+        </h2>
+
+        <div className={s.container}>
+          {testimonials.map((t, i) => (
+            <div key={i} className={`${s.card} ${cardPositions[i]}`}>
+              <div className={s.avatar}>
+                <PlaceholderIcon />
+              </div>
+              <div className={s.info}>
+                <h3 className={s.name}>{t.name}</h3>
+                <p className={s.role}>{t.role}</p>
+              </div>
+              <p className={s.text}>“{t.text}”</p>
+            </div>
+          ))}
+        </div>
+
+        <div className={s.navigation}>
+          <button className={s.navBtn}>
+            <ChevronLeft size={24} strokeWidth={1.5} />
+          </button>
+          <button className={`${s.navBtn} ${s.navBtnActive}`}>
+            <ChevronRight size={24} strokeWidth={1.5} />
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}

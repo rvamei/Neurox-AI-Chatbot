@@ -1,0 +1,135 @@
+.section {
+  background-color: #080808;
+  color: #fff;
+  padding: 140px 0 100px; /* Padding atas lebih besar untuk ruang card menonjol */
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 120px;
+}
+
+.pill {
+  display: inline-block;
+  padding: 6px 20px;
+  margin-bottom: 25px;
+  background: 
+    linear-gradient(#080808, #080808) padding-box, 
+    linear-gradient(to right, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0) 100%) border-box;
+  border: 0.84px solid transparent; 
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  letter-spacing: 0.02em;
+  backdrop-filter: blur(4px);
+}
+
+.mainTitle {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+
+.subDesc {
+  max-width: 380px;
+  font-size: 13px;
+  color: #888;
+  line-height: 1.6;
+}
+
+/* GRID SETTING */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: flex-end; /* KUNCI: Membuat semua rata bawah */
+}
+
+.card {
+  background-color: #0c0c0c;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 40px;
+  padding: 40px;
+  min-height: 324px; /* Tinggi standar kartu pinggir */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+}
+
+.activeCard {
+  background-color: #ff3d00;
+  border: none;
+  min-height: 328px; 
+  box-shadow: 0 20px 50px rgba(255, 61, 0, 0.15);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.serifNum {
+  font-family: 'Plus Jakarta Sans';
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.iconCircle {
+  width: 44px;
+  height: 44px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  letter-spacing: -0.5px;
+}
+
+.cardText {
+  font-size: 16px;
+  color: #999;
+  line-height: 1.6;
+}
+
+.activeCard .cardText {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.learnBtn {
+  margin-top: 30px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 992px) {
+  .grid { grid-template-columns: 1fr; align-items: stretch; }
+  .activeCard { min-height: 420px; }
+  .header { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .mainTitle { font-size: 40px; }
+}

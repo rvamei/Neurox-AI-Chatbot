@@ -1,0 +1,188 @@
+.section {
+  background-color: #110E0D00;
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 24px;
+}
+
+.mainCard {
+  position: relative;
+  background-color: #110E0D00;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  padding: 80px 60px;
+  gap: 40px;
+  overflow: hidden;
+}
+
+.bottomGlow {
+  position: absolute;
+  inset: 0; 
+  background: linear-gradient(
+    to top, 
+    rgba(150, 35, 0, 1) 20%, 
+    rgba(17, 14, 13, 0) 65%
+  );
+  z-index: 1;
+  pointer-events: none;
+  opacity: 8; /* Atur kepekatan sesuai selera */
+}
+
+.leftBox {
+  position: relative;
+  z-index: 5;
+  flex: 1.3;
+  background: #110E0D; 
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.boxTitle {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.boxSub {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* ══ PERBAIKAN SPACING KOLOM KEDUA AGAR LEBIH KEKANAN ══ */
+
+.statsGroup {
+  display: flex;
+  /* Menggunakan space-between agar kolom otomatis memanfaatkan ruang box secara maksimal */
+  justify-content: space-between; 
+  align-items: flex-start;
+  width: 100%;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  flex: 1; /* Membagi porsi ruang box secara seimbang */
+}
+
+/* Berikan margin-left khusus pada item statistik kedua (kolom 35,000+) */
+.statItem:last-child {
+  margin-left: 24px; /* Menolak kolom kedua agar lebih bergeser ke kanan */
+}
+
+.statNum {
+  display: block;
+  font-size: 40px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.4);
+  line-height: 1.4;
+  
+  /* UBAH INI: Ganti nowrap menjadi normal agar teks label yang panjang 
+     bisa otomatis patah ke bawah dengan rapi jika mentok batas card */
+  white-space: normal; 
+}
+
+.rightContent {
+  position: relative;
+  z-index: 5;
+  flex: 1.2;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+  margin-bottom: 24px;
+  color: #fff;
+}
+
+.description {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+  margin-bottom: 40px;
+  max-width: 440px;
+}
+
+.ctaBtn {
+  display: inline-block;
+  background-color: #ff3d00;
+  color: #fff;
+  padding: 12px 97px;
+  border-radius: 100px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.ctaBtn:hover {
+  transform: scale(1.05);
+}
+
+/* DEKORASI RECTANGLE (DIAMOND) SESUAI POSISI image_bc6a05.png */
+.rectDecoration {
+  position: absolute;
+  right: -50px;
+  top: 40%;
+  transform: translateY(-50%);
+  z-index: 2;
+  pointer-events: none;
+  width: 300px;
+  height: 300px;
+}
+
+.rectOne, .rectTwo {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 40px;
+  transform: rotate(45deg);
+  position: absolute;
+}
+
+.rectOne {
+  width: 150px;
+  height: 150px;
+  right: 40px;
+  top: 120px;
+}
+
+.rectTwo {
+  width: 120px;
+  height: 120px;
+  right: -10px;
+  top: -70px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+@media (max-width: 1024px) {
+  .mainCard { 
+    flex-direction: column; 
+    padding: 60px 40px; 
+    text-align: center;
+  }
+  .description { margin: 0 auto 40px; }
+  .title { font-size: 42px; }
+  .rectDecoration { display: none; }
+}

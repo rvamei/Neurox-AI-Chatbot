@@ -1,0 +1,233 @@
+.page {
+  background: #080808;
+  min-height: 100vh;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #fff;
+  position: relative;
+}
+
+.heroGlow {
+  position: fixed;
+  top: 0; right: 0;
+  width: 550px; height: 500px;
+  background: radial-gradient(ellipse at 100% 0%,
+    rgba(160,44,5,.55)  0%,
+    rgba(110,28,3,.30) 35%,
+    transparent        70%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.article {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 110px 40px 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.articleHeader {
+  margin-bottom: 28px;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: -1.2px;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+
+.tagRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 6px 16px;
+  border: 1px solid rgba(249, 249, 249, 1);
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(255,255,255,.8);
+  background: transparent;
+}
+
+.heroImg {
+  width: 100%;
+  height: 320px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #EBEBEB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+.imgAsset {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.body {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 1);
+  line-height: 1.85;
+}
+
+.body p {
+  margin: 0 0 16px;
+}
+
+.body h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -.5px;
+  margin: 36px 0 12px;
+  line-height: 1.2;
+}
+
+.body ul {
+  padding-left: 20px;
+  margin: 8px 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.body ul li {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 1);
+  list-style: disc;
+  line-height: 1.6;
+}
+
+.moreSection {
+  padding: 10px 0 10px; 
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  overflow-x: hidden; 
+}
+
+.moreInner {
+  display: contents; 
+}
+
+.moreBadge {
+  display: block;
+  width: max-content;
+  margin: 0 auto 14px;
+  padding: 7px 20px;
+  background:
+    linear-gradient(#080808, #080808) padding-box,
+    linear-gradient(to right, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%) border-box;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(249, 249, 249, 1);
+  text-align: center;
+}
+
+.moreTitle {
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: -1.5px;
+  margin: 0 0 32px;
+  text-align: center; 
+}
+
+.moreGrid {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+  padding: 0 calc((100% - 1097px) / 2 + 70px) 25px;
+  overflow-x: auto;
+  scrollbar-width: none; 
+}
+
+.moreGrid::-webkit-scrollbar {
+  display: none; 
+}
+
+.moreCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: transform .2s;
+  flex: 0 0 275px; 
+  width: 275px;
+  max-width: 275px;
+  box-sizing: border-box;
+}
+
+.moreCard:hover { transform: translateY(-3px); }
+.moreCard:hover .moreCardTitle { color: #FC3800; }
+
+.moreImg {
+  width: 100%;
+  height: 170px;
+  background: #EBEBEB;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.moreTagRow {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.moreCardTitle {
+  font-size: 27px;            
+  font-weight: 400;           
+  color: #fff;
+  letter-spacing: -0.1px;     
+  line-height: 1.3;    
+  margin: 0;
+  transition: color .2s;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 1097px) {
+  .moreGrid {
+    padding-left: 70px;
+    padding-right: 70px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .moreGrid { 
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .article   { padding: 100px 24px 48px; }
+  .title     { font-size: 30px; }
+  .moreTitle { font-size: 26px; }
+  .moreGrid { 
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}

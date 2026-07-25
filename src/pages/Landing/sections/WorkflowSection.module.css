@@ -1,0 +1,202 @@
+.section {
+  padding: 100px 0 0;
+  background: #080808;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(circle at 50% 40%, black 40%, transparent 85%);
+  -webkit-mask-image: radial-gradient(circle at 50% 40%, black 40%, transparent 85%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glow {
+  position: absolute;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(ellipse at 85% 5%,
+    rgba(160,40,5,.6) 0%,
+    rgba(100,20,3,.3) 30%,
+    transparent 65%
+  );
+  top: -150px;
+  right: -100px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 64px;
+  position: relative;
+  z-index: 1;
+}
+
+.topCenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 72px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 10px 28px;
+  background: 
+    linear-gradient(#080808, #080808) padding-box, 
+    linear-gradient(to right, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0) 100%) border-box;
+  border: 0.84px solid transparent; 
+  border-radius: 100px;
+  
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  font-size: 60px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: -0.03em; 
+  line-height: 1.1;
+  margin: 0;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 60px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 16px 26px;
+  border-radius: 100px;
+  font-size: 17px;
+  font-weight: 500;
+  color: rgba(172, 172, 172, 1); 
+  width: fit-content;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: color .2s, background-color .2s, border-color .2s, transform .2s;
+}
+
+.featureItem:hover { 
+  color: #ffffff; 
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.featureItemActive {
+  background: #FC3800;
+  border-color: #FC3800; 
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 2px 10px rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 32px rgba(252, 56, 0, 0.3);
+}
+
+.featureLeftBlock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.featureIcon { 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px; 
+  height: 22px;
+  flex-shrink: 0; 
+  opacity: 0.8; 
+}
+
+.featureNum { 
+  font-size: 17px; 
+  font-weight: 600;
+  min-width: 20px; 
+  opacity: 0.9;
+}
+
+.featureLabel { 
+  font-size: 19px; 
+  letter-spacing: -0.3px;
+  white-space: nowrap; 
+}
+
+.mockupWrap {
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+  box-shadow:
+    0 -8px 60px rgba(0,0,0,.7),
+    0 0 0 1px rgba(255,255,255,.08);
+  line-height: 0;
+  position: relative; 
+}
+
+.mockupWrap::after {
+  content: '';
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  height: 120px;
+  background: linear-gradient(
+    to bottom,
+    rgba(2, 2, 2, 0) 0%,
+    rgba(2, 2, 2, 0.4) 40%,
+    rgba(2, 2, 2, 0.85) 75%,
+    rgba(2, 2, 2, 1) 100%
+  );
+  pointer-events: none; 
+  z-index: 5; 
+}
+
+.dashImg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px 20px 0 0;
+}
+
+@media (max-width: 1024px) {
+  .inner { padding: 0 32px; }
+  .title { font-size: 44px; }
+  .content { grid-template-columns: 200px 1fr; gap: 24px; }
+}
+
+@media (max-width: 768px) {
+  .content { grid-template-columns: 1fr; }
+  .featureList { flex-direction: row; flex-wrap: wrap; padding-top: 0; }
+  .title { font-size: 32px; }
+  .inner { padding: 0 20px; }
+}

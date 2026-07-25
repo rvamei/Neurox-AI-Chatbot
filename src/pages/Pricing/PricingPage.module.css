@@ -1,0 +1,402 @@
+.page {
+  position: relative;
+  background: #080808;
+  min-height: 100vh;
+  color: #fff;
+  overflow-x: hidden; 
+}
+
+.figmaSvgGlow {
+  position: absolute;
+  top: -300px; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1440px;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;  
+}
+
+.figmaSvgGlow svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero {
+  position: relative;
+  padding: 160px 0 60px; 
+  text-align: center;
+}
+
+.heroInner {
+  max-width: 950px; 
+  margin: 0 auto;
+  padding: 0 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.heroTitle {
+  font-size: 68px; 
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: -3px; 
+  line-height: 1.1;
+  margin: 0 0 24px;
+}
+
+.heroDesc {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.6); 
+  line-height: 1.6;
+  margin: 0 0 44px; 
+}
+
+.toggle {
+  display: inline-flex;
+  background: #160A06;
+  border: 1px solid rgba(252, 59, 0, 1);
+  border-radius: 100px;
+  gap: 4px;
+}
+
+.toggleBtn {
+  padding: 13px 60px; 
+  border-radius: 100px;
+  border: none;
+  font-size: 16px; 
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .22s;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.toggleBtnOn  { background: #FC3800; color: #fff; font-weight: 600; }
+.toggleBtnOff { background: transparent; color: #fff; }
+
+
+.cardsSection { 
+  position: relative;
+  z-index: 1;
+  padding: 20px 0 100px; 
+}
+
+.cardsInner {
+  max-width: 1240px; 
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px; 
+  align-items: stretch; 
+}
+
+.card {
+  border-radius: 28px; 
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 1); 
+  background: #110E0D;
+  display: flex;
+  flex-direction: column;
+  height: 100%; 
+  transition: transform .2s, border-color .2s;
+}
+.card:hover { transform: translateY(-4px); }
+
+.cardTop {
+  background: #181818;
+  border-radius: 24px;
+  margin: 20px;
+  padding: 40px 24px 32px; 
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cardTopPopular {
+  background: linear-gradient(135deg, #FF4D00 0%, #C72C00 100%);
+}
+
+.planName {
+  font-size: 14px; 
+  color: #F9F9F9;
+  font-weight: 500;
+  opacity: 0.9; 
+  margin: 0;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  color: #F9F9F9;
+  gap: 4px; 
+  margin: 0; 
+  line-height: 1;
+}
+
+.dollar { 
+  font-size: 28px; 
+  font-weight: 400; 
+  position: relative;
+  color: #F9F9F9;
+  top: -4px; 
+}
+
+.priceNum { 
+  font-size: 32px; 
+  font-weight: 400; 
+  letter-spacing: -1px; 
+  color: #F9F9F9;
+  line-height: 1;
+}
+
+.customPrice {
+  font-size: 32px; 
+  font-weight: 600; 
+  letter-spacing: -1px;
+  color: #F9F9F9; 
+  margin: 4px 0; 
+  line-height: 1;
+}
+
+.pricePer { 
+  font-size: 15px; 
+  font-weight: 500;
+  color: #F9F9F9;
+  opacity: 0.9; 
+}
+
+.planDesc {
+  font-size: 13px; 
+  color: #F9F9F9;
+  line-height: 1.45; 
+  max-width: 250px;
+  font-weight: 600; 
+  margin: 4px 0 0; 
+  opacity: 0.9; 
+}
+
+.cardBottom {
+  padding: 10px 36px 36px 36px; 
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.featuresLabel {
+  font-size: 20px; 
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 8px;
+}
+
+.featuresDesc {
+  font-size: 13px;
+  color: rgba(255,255,255,.5);
+  line-height: 1.2;
+  margin: 0 0 24px;
+}
+.cardBottomPopular .featuresDesc { color: #F9F9F9; opacity: 0.8; }
+
+.featureList {
+  list-style: none;
+  padding: 0; 
+  margin: 0 0 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px; 
+  flex: 1;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px; 
+  color: rgba(255,255,255,.85);
+}
+.cardBottomPopular .featureItem { color: #fff; }
+
+.cardCta {
+  display: block;
+  text-align: center;
+  padding: 16px; 
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 600;
+  border: 1.2px solid #FC3B00;
+  color: #fff;
+  text-decoration: none;
+  transition: all .2s;
+}
+.cardCta:hover { background: rgba(252, 59, 0, 0.1); }
+
+.cardCtaPopular {
+  background: #FC3B00 !important;
+  color: #fff !important;
+  border: none !important;
+}
+.cardCtaPopular:hover { background: #e03400 !important; }
+
+.faqSection { padding: 100px 0 120px; }
+
+.faqInner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  /* KUNCI 1: Mengatur ukuran kolom kiri (title) & kanan (list) secara proporsional */
+  grid-template-columns: 320px 1fr; 
+  /* KUNCI 2: Mengecilkan gap dari 100px menjadi 40px agar list mepet ke kiri */
+  gap: 40px; 
+  align-items: flex-start;
+}
+
+.faqLeft { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 16px; 
+  /* Menghilangkan sisa space kosong bawaan jika ada */
+  width: 100%;
+}
+
+.faqBadge {
+  display: inline-block;
+  width: fit-content;
+  padding: 6px 20px;
+  background: 
+    linear-gradient(#080808, #080808) padding-box, 
+    linear-gradient(to right, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0) 100%) border-box;
+  border: 0.84px solid transparent; 
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 1);
+  letter-spacing: 0.05em;
+  text-transform: none; 
+}
+
+.faqTitle {
+  font-size: 48px; /* Diperbesar dari 44px */
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.faqRight { display: flex; flex-direction: column; }
+
+.faqItem {
+  border-bottom: 1px solid #4E4B4B;
+  transition: all .2s;
+}
+.faqItem:first-child { border-top: 1px solid #4E4B4B; }
+
+.faqRow {
+  display: flex;
+  align-items: center;
+  gap: 28px; /* Gap diperlebar */
+  padding: 32px 0; /* Padding vertikal dipertebal biar ga sumpek */
+  cursor: pointer;
+  user-select: none;
+}
+.faqRow:hover .faqQ { color: #fff; }
+
+.faqNum {
+  font-size: 32px; /* Disesuaikan persis figma (32px) */
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1); 
+  min-width: 44px;
+  flex-shrink: 0;
+}
+
+/* Pastikan container pertanyaan menggunakan flex agar text dan tombol arrow terpisah */
+.faqRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 0;
+  cursor: pointer;
+  user-select: none;
+  width: 100%; /* Memastikan barisnya mengambil penuh area kanan */
+}
+
+.faqQ {
+  font-size: 32px; 
+  font-weight: 500; 
+  color: #FFF;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+  transition: color .2s;
+  
+  /* Tetap batasi lebar teks biar patah barisnya pas seperti figma */
+  max-width: 520px; 
+  width: 100%;
+}
+
+.faqBtn {
+  width: 44px; 
+  height: 44px;
+  border-radius: 50%;
+  background: #181818; 
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all .2s;
+
+  /* KUNCI UTAMA: Memaksa button selalu menendang ke kanan penuh */
+  margin-left: auto; 
+}
+
+.faqBtnOpen {
+  background: #FC3800;
+  border-color: #FC3800;
+  color: #fff;
+}
+
+.faqAnswer {
+  padding: 0 0 32px 72px; 
+  max-width: 720px; /* Membatasi teks jawaban juga agar tidak terlalu melar ke kanan */
+}
+
+.faqAnswer p {
+  font-size: 16px; 
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ══ RESPONSIVE ══ */
+@media (max-width: 1150px) {
+  .cardsGrid { gap: 16px; }
+  .faqInner { gap: 40px; }
+}
+
+@media (max-width: 1024px) {
+  .cardsInner { padding: 0 32px; }
+  .faqInner   { padding: 0 32px; grid-template-columns: 1fr; gap: 48px; }
+  .heroTitle  { font-size: 52px; }
+}
+
+@media (max-width: 768px) {
+  .cardsGrid  { grid-template-columns: 1fr; gap: 24px; }
+  .heroTitle  { font-size: 40px; }
+  .faqTitle   { font-size: 36px; }
+  .faqQ       { font-size: 24px; }
+  .faqNum     { font-size: 24px; min-width: 30px; }
+  .faqAnswer  { padding-left: 54px; }
+}

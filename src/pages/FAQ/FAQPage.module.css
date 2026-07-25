@@ -1,0 +1,297 @@
+.page {
+  background: #110E0D;
+  min-height: 100vh;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.glowContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, black 0%, black 20%, transparent 40%);
+  -webkit-mask-image: linear-gradient(to bottom, black 0%, black 20%, transparent 40%);
+}
+
+.heroGlow {
+  position: absolute;
+  width: 2063px;
+  height: 2063px;
+  top: -1166px;
+  left: -311px;
+  background: 
+    linear-gradient(to bottom, rgba(13, 11, 10, 0.4) 0%, transparent 40%),
+    radial-gradient(circle, rgba(252, 59, 0, 1) 0%, rgba(13, 11, 10, 0) 45%);
+  filter: blur(200px);
+  opacity: 0.75; 
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 140px 64px 60px;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  align-items: center;
+  gap: 40px;
+}
+
+.heroLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.badge{
+  position: relative; 
+  display: inline-block;
+  padding: 6px 20px;
+  width: fit-content;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9); 
+  line-height: 1.2;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 100px; 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); 
+}
+
+.badge::before {
+  content: "";
+  position: absolute;
+  inset: 0; 
+  border-radius: 100px; 
+  padding: 1px; 
+  background: linear-gradient(to right, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none; 
+}
+
+.heroTitle {
+  font-size: 75px;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+
+.heroRight {
+  display: flex;
+  justify-content: flex-start;
+  width: 200%;
+  position: relative;
+}
+
+.imgWrapper {
+  width: 100%;
+  max-width: 707px;
+  border-top-left-radius: 24px;
+  border-bottom-left-radius: 24px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  padding: 1px;
+  aspect-ratio: 16 / 10.5;
+  overflow: hidden;
+  position: relative; 
+}
+
+.imgWrapper::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 90px;
+  width: 100%;
+  height: 181px;
+  background: linear-gradient(
+    to bottom,
+    rgba(8, 8, 8, 0) 0%,
+    rgba(8, 8, 8, 0.8) 60%,
+    rgba(8, 8, 8, 1) 100%
+  );
+  pointer-events: none; 
+  z-index: 2;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 0;
+}
+
+.heroImg {
+  width: 100%;
+  height: 75%;
+  display: block;
+  object-fit: fill;
+  border-top-left-radius: 23px;
+  border-bottom-left-radius: 23px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.faqSection {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 0 auto;
+  margin-top: -120px; 
+  padding: 0 64px 120px; 
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 130px;
+  align-items: flex-start; 
+}
+
+
+.faqInner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 320px 1fr; 
+  gap: 40px; 
+  align-items: flex-start;
+}
+
+.faqLeft { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 16px; 
+  width: 100%;
+}
+
+.faqBadge {
+  display: inline-block;
+  width: fit-content;
+  padding: 6px 20px;
+  background: 
+    linear-gradient(#080808, #080808) padding-box, 
+    linear-gradient(to right, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0) 100%) border-box;
+  border: 0.84px solid transparent; 
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 1);
+  letter-spacing: 0.05em;
+  text-transform: none; 
+}
+
+.faqTitle {
+  font-size: 48px; 
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.faqRight { display: flex; flex-direction: column; }
+
+.faqItem {
+  border-bottom: 1px solid #4E4B4B;
+  transition: all .2s;
+}
+.faqItem:first-child { border-top: 1px solid #4E4B4B; }
+
+.faqRow {
+  display: flex;
+  align-items: center;
+  gap: 28px; 
+  padding: 32px 0; 
+  cursor: pointer;
+  user-select: none;
+}
+.faqRow:hover .faqQ { color: #fff; }
+
+.faqNum {
+  font-size: 32px; 
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1); 
+  min-width: 44px;
+  flex-shrink: 0;
+}
+
+.faqRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 0;
+  cursor: pointer;
+  user-select: none;
+  width: 100%; 
+}
+
+.faqQ {
+  font-size: 32px; 
+  font-weight: 500; 
+  color: #FFF;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+  transition: color .2s;
+  max-width: 520px; 
+  width: 100%;
+}
+
+.faqBtn {
+  width: 44px; 
+  height: 44px;
+  border-radius: 50%;
+  background: #181818; 
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all .2s;
+  margin-left: auto; 
+}
+
+.faqBtnOn {
+  background: #FC3B00; 
+  border-color: #FC3B00;
+  color: #fff;
+}
+
+.faqAnswer {
+  padding: 0 0 32px 72px; 
+  max-width: 720px; 
+}
+
+.faqAnswer p {
+  font-size: 16px; 
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1024px) {
+  .hero { padding: 120px 40px 40px; grid-template-columns: 1fr; gap: 40px; }
+  .heroRight { justify-content: center; }
+  /* Menyesuaikan padding responsive agar tetap rapat ke atas */
+  .faqSection { padding: 10px 40px 80px; grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 768px) {
+  .heroTitle { font-size: 44px; }
+  .faqTitle { font-size: 32px; }
+  .faqQ { font-size: 17px; }
+  .faqAnswer { padding: 0 0 24px 74px; }
+}

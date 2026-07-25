@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
+
+:root {
+  /* === PRIMARY COLORS (from style guide) === */
+  --primary-10: #FEBEAA;
+  --primary-20: #FD8D80;
+  --primary-30: #FD7C55;
+  --primary-40: #FC5C2B;
+  --primary-50: #FC3800;
+  --primary-60: #D23100;
+  --primary-70: #A82700;
+  --primary-80: #7E1E00;
+  --primary-90: #541400;
+  --primary-100: #320C00;
+
+  /* === NATURAL COLORS (from style guide) === */
+  --n-10: #FFFFFF;
+  --n-20: #F9F9F9;
+  --n-30: #E8E8E8;
+  --n-40: #ACACAC;
+  --n-50: #707070;
+  --n-60: #707070;
+  --n-70: #595959;
+  --n-80: #242424;
+  --n-90: #1A1A1A;
+  --n-100: #080808;
+
+  /* === SEMANTIC === */
+  --accent:        #FC3800;
+  --accent-hover:  #FD5525;
+  --accent-dim:    rgba(252, 56, 0, 0.12);
+  --accent-border: rgba(252, 56, 0, 0.30);
+
+  --bg:         #0B0B0B;
+  --bg-2:       #111111;
+  --bg-card:    #161616;
+  --bg-card-2:  #1C1C1C;
+
+  --text:       #FFFFFF;
+  --text-2:     #ACACAC;
+  --text-3:     #595959;
+
+  --line:       rgba(255,255,255,0.08);
+  --line-2:     rgba(255,255,255,0.12);
+
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+  --r-2xl: 28px;
+
+  --font: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --max-w: 1280px;
+  --px: 80px; /* horizontal page padding */
+}
+
+/* ===== RESET ===== */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+#root {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+  border: none !important;
+  border-inline: none !important;
+  display: block !important;
+  min-height: 100vh;
+  background: var(--bg);
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+button { cursor: pointer; font-family: var(--font); }
+ul, ol { list-style: none; }
+
+@media (max-width: 1024px) { :root { --px: 40px; } }
+@media (max-width: 640px)  { :root { --px: 20px; } }

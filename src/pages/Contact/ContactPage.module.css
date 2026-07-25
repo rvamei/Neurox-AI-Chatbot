@@ -1,0 +1,290 @@
+.page {
+  background: #110E0D;
+  min-height: 100vh;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden; 
+}
+
+.heroArea {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.mainGrid {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto; 
+  padding: 205px 124px 100px; 
+  display: flex;
+  flex-direction: row; 
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px; 
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+}
+
+.bgText {
+  position: absolute;
+  left: 50%; 
+  top: 100px; 
+  transform: translateX(-50%);
+  font-size: clamp(80px, 12vw, 180px);
+  font-weight: 900; 
+  line-height: 120%; 
+  letter-spacing: -0.05em; 
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 0;
+  user-select: none;
+  background: linear-gradient(
+    to bottom, 
+    rgba(228, 228, 228, 0.06) 50%,   
+    rgba(126, 126, 126, 0.01) 70%,  
+    rgba(126, 126, 126, 0) 100%     
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent; 
+}
+
+.glowContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.heroGlow {
+  position: absolute;
+  width: 2063px;
+  height: 2063px;
+  top: -1166px;
+  left: -311px;
+  background: 
+linear-gradient(to top, #0D0B0A 0%, transparent 50%),
+    linear-gradient(to bottom, rgba(13, 11, 10, 0.8) 0%, transparent 40%),
+    radial-gradient(circle, rgba(252, 59, 0, 1) 0%, rgba(13, 11, 10, 0) 55%);
+  opacity: 0.85; 
+}
+
+.left {
+  flex: 0 1 546px; 
+  display: flex;
+  flex-direction: column;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 18px;
+  width: fit-content;
+  border: 1px solid ;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9); 
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); 
+  line-height: 1.2;
+}
+
+.title {
+  font-size: 50px;
+  font-weight: 500;
+  color: #F9F9F9;
+  letter-spacing: -2px;
+  line-height: 1.08;
+  margin: 15px 0 16px; 
+}
+
+.desc {
+  font-size: 14px;
+  color: rgba(249, 249, 249, 1);
+  line-height: 1.7;
+  margin: 0 0 48px; 
+}
+
+.contactCards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px; 
+  width: 100%;
+}
+
+.contactCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(28, 28, 28, 1);
+  border: 1px solid transparent; 
+  border-radius: 15px; 
+  padding: 9px 32px; 
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.contactCard:hover {
+  background: linear-gradient(#1a1a1a, #1a1a1a) padding-box, 
+              linear-gradient(to right, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.05)) border-box;
+  transform: translateX(4px);
+}
+
+.contactLabel {
+  font-size: 16px;
+  color: #F9F9F9;
+  margin-bottom: 3px;
+  font-weight: 400;
+}
+
+.contactValue {
+  font-size: 16px; 
+  color: rgba(249, 249, 249, 1);
+  font-weight: 400;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.arrowBtn {
+  width: 44px; 
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.contactCard:hover .arrowBtn {
+  background: #FC3800; 
+  border-color: #FC3800;
+  color: #fff;
+}
+
+.right {
+  flex: 0 1 598px; 
+  display: flex;
+  justify-content: flex-end;
+}
+
+.formBox {
+  width: 550px;
+  min-height: 50px; 
+  background: rgba(0, 0, 0, 0.32); 
+  backdrop-filter: blur(28.2px); 
+  border: 1px solid rgba(255, 255, 255, 0.08); 
+  border-radius: 24px; 
+  padding: 24px; 
+  display: flex;
+  flex-direction: column; 
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.input, .textarea {
+  background: rgba(69, 69, 69, 1); 
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: 12px; 
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  outline: none;
+  transition: border-color .2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.textarea {
+  height: 90px; 
+  min-height: 90px;
+  max-height: 160px;
+  resize: vertical; 
+}
+
+.input::placeholder, .textarea::placeholder { 
+  color: #ACACAC; 
+}
+
+.input:focus, .textarea:focus { 
+  border-color: rgba(255, 255, 255, .28); 
+}
+
+.textarea {
+  resize: none;
+  line-height: 1.6;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 16px;
+  background: #FC3800;
+  color: #fff;
+  border: none;
+  border-radius: 100px;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  cursor: pointer;
+  transition: background .2s, transform .15s;
+  margin-top: auto; 
+}
+
+.submitBtn:hover { 
+  background: #FD5525; 
+}
+
+@media (max-width: 1200px) {
+  .mainGrid {
+    padding: 180px 40px 80px;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 992px) {
+  .mainGrid {
+    flex-direction: column;
+    align-items: center;
+    padding: 140px 24px 60px;
+  }
+  .left, .right, .formBox {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .title { font-size: 38px; }
+  .contactCard { padding: 16px 20px; }
+  .contactValue { font-size: 16px; }
+}

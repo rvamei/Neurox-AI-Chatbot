@@ -1,0 +1,206 @@
+.page {
+  min-height: 100vh;
+  background-color: #0D0C0B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  gap: 80px;
+  align-items: center;
+}
+
+.leftSide {
+  flex: 1;
+  max-width: 450px;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.welcomeText {
+  font-size: 32px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.welcomeSub {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.inputGroup label {
+  display: block;
+  color: #F9F9F9;           
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.input {
+  width: 100%;
+  background: #454545; 
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 14px 16px;
+  color: #ACACAC;          
+  font-size: 14px;
+}
+
+.input::placeholder {
+  color: #ACACAC;
+  opacity: 1;
+}
+
+.input[type="password"]::placeholder {
+  color: #FFFFFF;
+  opacity: 1;
+}
+
+.passwordWrapper {
+  position: relative;
+}
+
+.eyeIcon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+}
+
+.forgotWrapper {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.forgotLink {
+  color: #F9F9F9;            
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.signInBtn {
+  background: #FC3800;
+  color: #fff;
+  border: none;
+  border-radius: 100px;
+  padding: 16px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #F9F9F9;    
+  margin: 2px auto;   
+  width: 100%;
+  max-width: 140px;    
+}
+
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #F9F9F9; 
+}
+
+.divider span { 
+  font-size: 12px; 
+  font-weight: 600; 
+}
+
+.googleBtn {
+  background: none;
+  border: 1px solid #333;
+  border-radius: 100px;
+  padding: 14px;
+  color: #fff;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.googleBtn img { width: 18px; }
+
+.signupText {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+.signupText a {
+  color: #FC3800;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.rightSide {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.gradientCard {
+  width: 100%;
+  max-width: 450px;
+  aspect-ratio: 4/5;
+  background: linear-gradient(160deg, #6B240C 0%, #1A0B05 40%, #0D0C0B 100%);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: flex-end;
+  padding: 48px;
+  position: relative;
+}
+
+.cardContent { position: relative; z-index: 2; }
+
+.cardLogo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.cardLogo img { width: 40px; }
+.cardLogo span { font-size: 24px; font-weight: 700; color: #fff; }
+
+.cardTitle {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.cardSub { color: #888; font-size: 14px; line-height: 1.6; }
+
+@media (max-width: 900px) {
+  .rightSide { display: none; }
+}
